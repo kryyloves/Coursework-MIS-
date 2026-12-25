@@ -38,20 +38,20 @@ Coursework-MIS-/
 ├── dashboard.php             # дашборд, меню зависит от роли
 ├── medications.php           # справочник препаратов
 ├── suppliers.php             # справочник поставщиков
-├── add_batch.php             # приёмка партии (Ф1, Ф2)
+├── add_batch.php             # приёмка партии
 ├── batches.php               # журнал партий
-├── returns.php               # возврат поставщику (Ф5)
-├── write_offs.php            # списание (Ф4, Ф5)
-├── requests.php              # заявки отделений (Ф6)
+├── returns.php               # возврат поставщику
+├── write_offs.php            # списание
+├── requests.php              # заявки отделений
 ├── add_request.php           # создание заявки
-├── request_process.php       # обработка заявки (одобрение/отказ)
-├── dispatch.php              # комплектация по FEFO (Ф7)
+├── request_process.php       # обработка заявки
+├── dispatch.php              # комплектация по FEFO
 ├── dispatch_process.php      # оформление отпуска
-├── inventory.php             # список инвентаризаций (Ф8)
+├── inventory.php             # список инвентаризаций
 ├── inventory_create.php      # проведение инвентаризации
-├── temperatures.php          # журнал температур (Ф3)
-├── alerts.php                # уведомления и запрет на отпуск (Ф3, Ф4)
-├── mdlp.php                  # очередь «Честный ЗНАК» (Ф9)
+├── temperatures.php          # журнал температур
+├── alerts.php                # уведомления и запрет на отпуск
+├── mdlp.php                  # очередь «Честный ЗНАК»
 └── index.php                 # редирект на dashboard
 ```
 
