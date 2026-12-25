@@ -28,6 +28,9 @@ Coursework-MIS-/
 │   ├── med_warehouse.sql     # схема БД (CREATE TABLE)
 │   ├── seed_demo.sql         # демонстрационные данные
 │   └── time_shift.sql        # сдвиг дат к текущему дню
+├── diagrams/
+│   ├── IDEF0 для Курсача v_11 (без IDEF3).bp1
+│   └── IDEF3 для Курсача v_10 (старые IDEF0).bp1
 ├── assets/
 │   └── styles.css
 ├── login.php                 # вход в систему
